@@ -1,0 +1,6 @@
+"Comparison","Delta_RMSE","Delta_95CI","SVR_Win_Pct"
+"SVR - Persistence",-7.2352,"[-7.368, -7.091]",100
+"SVR - GAMM_Spline",-0.168,"[-0.237, -0.097]",100
+"SVR - GBM_Untuned",0.045,"[-0.015, 0.098]",6.1
+"SVR - RF",-0.0027,"[-0.076, 0.065]",49.9
+"SVR - GBM_Tuned",-0.0503,"[-0.105, 0.007]",95.3

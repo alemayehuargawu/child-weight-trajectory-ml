@@ -1,0 +1,79 @@
+"Subgroup_Var","Subgroup","N","Model","RMSE","MAE","Bias","MAPE","R2"
+"Country","Ethiopia",1332,"Persistence",9.271,8.413,-8.3938,32.86,0.277
+"Country","Ethiopia",1332,"GAMM_Spline",3.168,2.226,-0.0557,8.14,0.916
+"Country","Ethiopia",1332,"GBM_Untuned",2.874,1.959,0.0148,7.2,0.931
+"Country","Ethiopia",1332,"RF",2.931,2.014,0.2333,7.45,0.928
+"Country","Ethiopia",1332,"GBM_Tuned",3.048,2.081,0.1348,7.6,0.922
+"Country","Ethiopia",1332,"SVR",2.979,2.05,-0.043,7.55,0.925
+"Country","India",1489,"Persistence",9.902,8.702,-8.67,33.25,0.327
+"Country","India",1489,"GAMM_Spline",3.597,2.366,0.1886,8.4,0.911
+"Country","India",1489,"GBM_Untuned",3.448,2.181,0.1266,7.73,0.918
+"Country","India",1489,"RF",3.468,2.277,0.2933,8.27,0.917
+"Country","India",1489,"GBM_Tuned",3.52,2.309,0.1878,8.32,0.915
+"Country","India",1489,"SVR",3.518,2.234,-0.1022,7.8,0.915
+"Country","Peru",1410,"Persistence",12.434,11.001,-10.9701,34.34,0.367
+"Country","Peru",1410,"GAMM_Spline",4.214,2.869,0.0837,8.31,0.927
+"Country","Peru",1410,"GBM_Untuned",4.006,2.68,0.0377,7.8,0.934
+"Country","Peru",1410,"RF",4.129,2.722,-0.2092,7.82,0.93
+"Country","Peru",1410,"GBM_Tuned",4.083,2.747,-0.0759,7.96,0.932
+"Country","Peru",1410,"SVR",3.945,2.671,-0.1995,7.76,0.936
+"Country","Vietnam",1477,"Persistence",11.619,10.235,-10.2225,34.26,0.364
+"Country","Vietnam",1477,"GAMM_Spline",4.202,2.865,-0.1955,8.7,0.917
+"Country","Vietnam",1477,"GBM_Untuned",3.977,2.655,-0.1728,8.18,0.925
+"Country","Vietnam",1477,"RF",3.971,2.678,-0.2417,8.27,0.926
+"Country","Vietnam",1477,"GBM_Tuned",4.061,2.742,-0.2156,8.42,0.922
+"Country","Vietnam",1477,"SVR",4.062,2.689,-0.3441,8.27,0.922
+"Gender","Male",2978,"Persistence",10.99,9.685,-9.6703,33.5,0.377
+"Gender","Male",2978,"GAMM_Spline",3.826,2.548,-0.0193,8.24,0.925
+"Gender","Male",2978,"GBM_Untuned",3.676,2.352,3e-04,7.54,0.93
+"Gender","Male",2978,"RF",3.711,2.402,0.0045,7.74,0.929
+"Gender","Male",2978,"GBM_Tuned",3.717,2.425,0.0307,7.81,0.929
+"Gender","Male",2978,"SVR",3.68,2.373,-0.1633,7.62,0.93
+"Gender","Female",2730,"Persistence",10.796,9.506,-9.4719,33.9,0.371
+"Gender","Female",2730,"GAMM_Spline",3.835,2.628,0.0343,8.56,0.921
+"Gender","Female",2730,"GBM_Untuned",3.552,2.401,0.0019,7.96,0.932
+"Gender","Female",2730,"RF",3.615,2.46,0.03,8.21,0.929
+"Gender","Female",2730,"GBM_Tuned",3.708,2.532,-0.0211,8.39,0.926
+"Gender","Female",2730,"SVR",3.643,2.465,-0.1878,8.11,0.928
+"Round","Round 2",1418,"Persistence",8.181,7.926,-7.9243,48.44,-8.57
+"Round","Round 2",1418,"GAMM_Spline",1.985,1.394,0.0034,8.46,0.437
+"Round","Round 2",1418,"GBM_Untuned",1.93,1.328,0.0202,8.03,0.468
+"Round","Round 2",1418,"RF",1.988,1.381,0.0197,8.42,0.435
+"Round","Round 2",1418,"GBM_Tuned",1.972,1.37,0.0744,8.36,0.444
+"Round","Round 2",1418,"SVR",1.919,1.309,-0.048,7.9,0.474
+"Round","Round 3",1430,"Persistence",6.051,5.516,-5.4979,24.59,-0.848
+"Round","Round 3",1430,"GAMM_Spline",2.227,1.494,-0.1021,6.61,0.75
+"Round","Round 3",1430,"GBM_Untuned",2.171,1.422,-0.1443,6.25,0.762
+"Round","Round 3",1430,"RF",2.163,1.432,-0.0095,6.37,0.764
+"Round","Round 3",1430,"GBM_Tuned",2.22,1.459,-0.0655,6.51,0.751
+"Round","Round 3",1430,"SVR",2.292,1.511,-0.126,6.66,0.735
+"Round","Round 4",1430,"Persistence",13.683,12.544,-12.5299,35.41,-1.469
+"Round","Round 4",1430,"GAMM_Spline",4.456,3.392,0.127,9.83,0.738
+"Round","Round 4",1430,"GBM_Untuned",4.187,3.015,0.09,8.69,0.769
+"Round","Round 4",1430,"RF",4.25,3.079,0.101,8.89,0.762
+"Round","Round 4",1430,"GBM_Tuned",4.311,3.17,-0.1059,9.08,0.755
+"Round","Round 4",1430,"SVR",4.304,3.072,-0.3628,8.76,0.756
+"Round","Round 5",1430,"Persistence",13.558,12.397,-12.3358,26.45,-0.751
+"Round","Round 5",1430,"GAMM_Spline",5.463,4.057,-0.0031,8.66,0.716
+"Round","Round 5",1430,"GBM_Untuned",5.128,3.728,0.0385,7.99,0.75
+"Round","Round 5",1430,"RF",5.192,3.816,-0.0442,8.19,0.743
+"Round","Round 5",1430,"GBM_Tuned",5.259,3.897,0.1212,8.41,0.737
+"Round","Round 5",1430,"SVR",5.11,3.765,-0.1622,8.09,0.751
+"wealth_tercile","Tercile 2 (Middle)",1385,"Persistence",11.628,10.255,-10.2276,29.71,0.059
+"wealth_tercile","Tercile 2 (Middle)",1385,"GAMM_Spline",4.194,2.923,-0.0638,8.43,0.878
+"wealth_tercile","Tercile 2 (Middle)",1385,"GBM_Untuned",3.893,2.685,-0.089,7.77,0.895
+"wealth_tercile","Tercile 2 (Middle)",1385,"RF",3.974,2.769,-0.0722,8,0.89
+"wealth_tercile","Tercile 2 (Middle)",1385,"GBM_Tuned",4.076,2.839,-0.1595,8.2,0.884
+"wealth_tercile","Tercile 2 (Middle)",1385,"SVR",4.027,2.794,-0.2876,8.11,0.887
+"wealth_tercile","Tercile 1 (Lowest)",1472,"Persistence",9.485,8.309,-8.2988,27.48,0.099
+"wealth_tercile","Tercile 1 (Lowest)",1472,"GAMM_Spline",3.301,2.299,0.0462,7.64,0.891
+"wealth_tercile","Tercile 1 (Lowest)",1472,"GBM_Untuned",3.137,2.099,0.0483,6.93,0.901
+"wealth_tercile","Tercile 1 (Lowest)",1472,"RF",3.213,2.149,0.184,7.13,0.897
+"wealth_tercile","Tercile 1 (Lowest)",1472,"GBM_Tuned",3.232,2.208,0.1951,7.36,0.895
+"wealth_tercile","Tercile 1 (Lowest)",1472,"SVR",3.13,2.131,-0.0992,7.05,0.902
+"wealth_tercile","Tercile 3 (Highest)",1433,"Persistence",13.554,11.947,-11.8903,29.32,0.073
+"wealth_tercile","Tercile 3 (Highest)",1433,"GAMM_Spline",5.133,3.737,0.036,9.06,0.867
+"wealth_tercile","Tercile 3 (Highest)",1433,"GBM_Untuned",4.867,3.396,0.0207,8.26,0.88
+"wealth_tercile","Tercile 3 (Highest)",1433,"RF",4.871,3.426,-0.0721,8.35,0.88
+"wealth_tercile","Tercile 3 (Highest)",1433,"GBM_Tuned",4.927,3.495,-0.0964,8.47,0.877
+"wealth_tercile","Tercile 3 (Highest)",1433,"SVR",4.904,3.441,-0.2698,8.38,0.879

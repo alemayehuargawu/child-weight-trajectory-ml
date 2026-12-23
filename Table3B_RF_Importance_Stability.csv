@@ -1,0 +1,17 @@
+"Predictor","Mean_IncMSE","SD_IncMSE"
+"Gender",80.01,3.04
+"Country",59.79,2.2
+"lagged_weight",40.61,1.28
+"horizon_yr",34.32,1.89
+"growth_rate",31.26,2.52
+"Age",26.84,1.06
+"Wealth_tm1",22.37,3.16
+"Mother.Age_tm1",9.78,3.58
+"Father.Age_tm1",8.3,4.14
+"Father.Edu_tm1",7.77,0.61
+"Mother.Edu_tm1",7.72,0.72
+"Residence_tm1",7.41,0.6
+"AccesstoSanitation_tm1",7.32,0.32
+"AccesstoElectricity_tm1",7.12,0.64
+"AccesstoSafeWater_tm1",7.02,0.73
+"HHSize_tm1",2.32,0.66

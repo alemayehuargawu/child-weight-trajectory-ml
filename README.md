@@ -6,13 +6,13 @@ All tables and figures were generated directly by `run_all.R` (which calls `R00_
 
 | Repository File | Manuscript Reference | Description |
 | :--- | :--- | :--- |
-| `Table1_Overall_Test_Performance.csv` | *(Update to final Table #)* | Overall test-set performance metrics across models |
-| `Table1B_Paired_Comparisons_SVR.csv` | *(Update to final Table #)* | Paired statistical comparisons against SVR |
-| `Table2_Subgroup_Performance.csv` | *(Update to final Table #)* | Subgroup performance breakdown |
-| `Table3A_GBM_Tuning_Audit.csv` | *(Update to final Table #)* | GBM hyperparameter tuning audit |
-| `Table3B_RF_Importance_Stability.csv` | *(Update to final Table #)* | Random Forest feature importance stability |
-| `Table3C_Birth_Anchor_Sensitivity.csv` | *(Update to final Table #)* | Birth-weight anchor sensitivity analysis |
-| `Table3D_LOCO_Validation.csv` | *(Update to final Table #)* | Leave-one-country-out (LOCO) validation results |
+| `Table1_Overall_Test_Performance.csv` | Table 3 | Overall test-set performance metrics across models |
+| `Table1B_Paired_Comparisons_SVR.csv` | Table 4 | Paired statistical comparisons against SVR |
+| `Table2_Subgroup_Performance.csv` | Supplementary Table S1 | Subgroup performance breakdown |
+| `Table3A_GBM_Tuning_Audit.csv` | Supplementary Table S2 Panel A | GBM hyperparameter tuning audit |
+| `Table3B_RF_Importance_Stability.csv` | Table 5 | Random Forest feature importance stability |
+| `Table3C_Birth_Anchor_Sensitivity.csv` | Supplementary Table S2 Panel B | Birth-weight anchor sensitivity analysis |
+| `Table3D_LOCO_Validation.csv` | Supplementary Table S3 & Table 6 | Leave-one-country-out (LOCO) validation results |
 
 ### Figures (`revision_outputs/figures/`)
 

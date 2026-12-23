@@ -12,7 +12,7 @@ All tables and figures were generated directly by `run_all.R` (which calls `R00_
 | `Table3A_GBM_Tuning_Audit.csv` | Supplementary Table S2 Panel A | GBM hyperparameter tuning audit |
 | `Table3B_RF_Importance_Stability.csv` | Table 5 | Random Forest feature importance stability |
 | `Table3C_Birth_Anchor_Sensitivity.csv` | Supplementary Table S2 Panel B | Birth-weight anchor sensitivity analysis |
-| `Table3D_LOCO_Validation.csv` | Supplementary Table S3 & Table 6 | Leave-one-country-out (LOCO) validation results |
+| `Table3D_LOCO_Validation.csv` | Supplementary Table S3 & Table 6   | Leave-one-country-out (LOCO) validation results    |
 
 ### Figures (`revision_outputs/figures/`)
 
